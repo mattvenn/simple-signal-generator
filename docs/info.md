@@ -158,6 +158,8 @@ cd test && make
 `test/test_hil.py` verifies frequency accuracy on real hardware using a
 Keysight oscilloscope and the RP2350. Probes on `uo[0]` (CH1) and `uo[1]` (CH2).
 
+All 8 HIL tests pass on ttgf26a and ttgf0p3 silicon. The frequency error was within 0.02 %, and the ch1 delay was within 0.5 cycles of the set value. See [silicon_bringup.md](silicon_bringup.md).
+
 ## External hardware
 
 - RP2350 (or any SPI master) connected to `uio[6:4]` (MOSI, CLK, CS_N) and `uio[3]` (MISO)
